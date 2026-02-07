@@ -27,7 +27,7 @@ Because this takes a screenshot of your monitor, whatever text you want to detec
 Either click the shortcut or launch the powershell script from command line. Then simply click **Start** to begin scanning for matching text. When a match is found, you will receive a notification, and the application will stop automatically. Alternatively, you may click **Stop** to stop the application.
 
 ### Discord Disclaimer
-If using the Discord notification type, and you want the notification to be sent to the Discord app on your phone, then the Desktop Discord App on your computer must *not* be running. Discord does not send mobile notifications if you are Active in another Discord app. See Dev post [here](https://twitter.com/discordapp/status/720723876934582272) for details. 
+If using the Discord notification type, and you want the notification to be sent to the Discord app on your phone, then the Desktop Discord App on your computer must *not* be running. As of writing this, Discord does *not* send mobile notifications if you are Active in another Discord app. See Dev post [here](https://twitter.com/discordapp/status/720723876934582272) for details. 
 
 My personal workaround to this is to set up a 2nd Discord account. My Desktop Discord app is logged into my main account, and my phone is logged in to the 2nd account that will receive notifications.
 
